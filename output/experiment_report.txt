@@ -1,0 +1,55 @@
+========================================================================
+EXPERIMENT REPORT
+Ocean Chemical Recovery Mechanism Identification
+========================================================================
+
+STUDY REGIONS
+----------------------------------------
+  NP: North Pacific (0-60N, 120-240E)
+  NA: North Atlantic (0-60N, 280-360E)
+  SO: Southern Ocean (70-40S, 0-360E)
+  TP: Tropical Pacific (15S-15N, 160-280E)
+
+TABLE 1: Key Variable Trends & Mechanism Judgment
+------------------------------------------------------------------------
+Region     pH slope   fCO2 slope  Omega slope    RSI slope  MEI_buf  MEI_CO2  MEI_sta   Anom% State                       
+------------------------------------------------------------------------
+NP        -1.45e-04    +1.45e-01    -5.89e-04    -1.29e-03    0.531    0.549    0.631   0.0% persistent_disturbance      
+NA        -1.39e-04    +1.40e-01    -5.26e-04    -1.22e-03    0.522    0.549    0.648   2.5% persistent_disturbance      
+SO        -1.49e-04    +1.39e-01    -4.91e-04    -1.23e-03    0.480    0.514    0.577   0.0% persistent_disturbance      
+TP        -1.32e-04    +1.50e-01    -7.59e-04    -1.49e-03    0.529    0.498    0.512   8.5% persistent_disturbance      
+
+Note: slope units are per-month.
+
+TABLE 2: Confidence Score Components
+------------------------------------------------------------------------
+Region      C_d      C_t      C_i      C_a Confidence Assessment          
+------------------------------------------------------------------------
+NP        0.998    0.263    1.000    1.000      0.778 Use with caution    
+NA        0.998    0.312    1.000    0.975      0.788 Use with caution    
+SO        0.998    0.154    1.000    1.000      0.746 Use with caution    
+TP        0.998    0.075    1.000    0.915      0.705 Use with caution    
+
+REGIONAL INTERPRETATION
+------------------------------------------------------------------------
+
+  [NP] North Pacific:
+  North Pacific: pH declining (-1.45e-04/mo), fCO2 rising (+1.45e-01/mo), Omega_arag declining (-5.89e-04/mo). This indicates persistent acidification pressure. Dominant mechanism evidence: stable adaptation (low-variance) (MEI_buffer=0.531, MEI_CO2=0.549, MEI_stable=0.631). Confidence is moderate (0.78); interpret with caution. Classified as persistent_disturbance — no clear recovery path is active in the study period.
+
+  [NA] North Atlantic:
+  North Atlantic: pH declining (-1.39e-04/mo), fCO2 rising (+1.40e-01/mo), Omega_arag declining (-5.26e-04/mo). This indicates persistent acidification pressure. Dominant mechanism evidence: stable adaptation (low-variance) (MEI_buffer=0.522, MEI_CO2=0.549, MEI_stable=0.648). Confidence is moderate (0.79); interpret with caution. Classified as persistent_disturbance — no clear recovery path is active in the study period.
+
+  [SO] Southern Ocean:
+  Southern Ocean: pH declining (-1.49e-04/mo), fCO2 rising (+1.39e-01/mo), Omega_arag declining (-4.91e-04/mo). This indicates persistent acidification pressure. Dominant mechanism evidence: stable adaptation (low-variance) (MEI_buffer=0.480, MEI_CO2=0.514, MEI_stable=0.577). Confidence is moderate (0.75); interpret with caution. Classified as persistent_disturbance — no clear recovery path is active in the study period.
+
+  [TP] Tropical Pacific:
+  Tropical Pacific: pH declining (-1.32e-04/mo), fCO2 rising (+1.50e-01/mo), Omega_arag declining (-7.59e-04/mo). This indicates persistent acidification pressure. Dominant mechanism evidence: buffer regulation (TA-driven) (MEI_buffer=0.529, MEI_CO2=0.498, MEI_stable=0.512). Confidence is moderate (0.71); interpret with caution. Classified as persistent_disturbance — no clear recovery path is active in the study period.
+
+SUMMARY
+------------------------------------------------------------------------
+Four-region comparison of surface ocean carbonate chemistry recovery mechanisms using the indicator chain method.
+
+OVERVIEW: 4/4 regions persistent_disturbance, 0/4 showing recovery-path evidence.
+
+IMPORTANT: This method is a diagnostic tool, not a physical prediction model.
+========================================================================
