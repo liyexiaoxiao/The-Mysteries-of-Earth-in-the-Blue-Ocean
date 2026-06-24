@@ -1,10 +1,7 @@
-# Ocean Chemical State Diagnosis & Recovery Signal Screening
+# 蓝色海洋中的地球奥秘课程论文
 
-基于碳酸盐体系指标链的大洋表层化学状态诊断与恢复信号筛查。
-
-## 论文
-
-Li Y. Ocean Surface Chemical State Diagnosis and Recovery Signal Screening Based on Carbonate System Indicator Chain. 2026.
+论文题目：大洋表层化学状态诊断与恢复信号筛查
+选题：挑战4 - 大洋化学成分发生变动后，是如何恢复的？
 
 ## 代码结构
 
@@ -25,9 +22,9 @@ Li Y. Ocean Surface Chemical State Diagnosis and Recovery Signal Screening Based
 pip install -r requirements.txt
 
 # 2. 下载数据
-# 从 NOAA NCEI 下载 OceanSODA-ETHZ v2025：
-# https://www.ncei.noaa.gov/access/ocean-carbon-acidification-data-system/oceans/ndp_103/ndp103.html
-# 将 .nc 文件放入 data/ 目录，并在 config.py 中更新 NETCDF_PATH
+从 NOAA NCEI 下载 OceanSODA-ETHZ v2025：
+https://www.ncei.noaa.gov/access/ocean-carbon-acidification-data-system/oceans/ndp_103/ndp103.html
+将 .nc 文件放入 data/ 目录，并在 config.py 中更新 NETCDF_PATH
 
 # 3. 运行完整流程
 python main.py
